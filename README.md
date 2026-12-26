@@ -7,7 +7,7 @@ Personal academic website of **Nischal Sadashivaiah (中文名：拉吉 · Raj)*
 ## Sections
 - **About:** name, Chinese name, student ID, program, research interests
 - **Education & Experience:** M.S. AI (Chang Gung University), B.E. ECE (PES Institute of Technology and Management), JNACS 2026 publication
-- **Research & Projects:** *AI-Powered Network Intrusion Detection System* (JNACS, Vol. 9, No. 2, 2026) and [FinSentiment Portal](https://github.com/NischalRaj16/finsentiment-portal)
+- **Research & Projects:** *AI-Powered Network Intrusion Detection System* (JNACS, Vol. 9, No. 2, 2026), [Thermoelectric Discovery Engine](https://github.com/NischalRaj16/thermoelectric-discovery-engine) (thesis research), [SafeReady Taiwan](https://github.com/NischalRaj16/SafeReady) (team project) and [FinSentiment Portal](https://github.com/NischalRaj16/finsentiment-portal), each with my role
 - **Contact:** email, LinkedIn, GitHub
 
 ## Tech

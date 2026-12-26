@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nischal Sadashivaiah · AI Master's Student, Chang Gung University</title>
-  <meta name="description" content="Personal website of Nischal Sadashivaiah (Raj), Master's student in Artificial Intelligence at Chang Gung University. Research in machine learning for network security; projects in financial NLP.">
+  <meta name="description" content="Personal website of Nischal Sadashivaiah (Raj), Master's student in Artificial Intelligence at Chang Gung University. Research in machine learning for thermoelectric materials and network security; projects in emergency support and financial NLP.">
   <meta name="theme-color" content="#0d9488">
   <meta name="author" content="Nischal Sadashivaiah">
   <link rel="canonical" href="https://nischal-sadashivaiah.vercel.app/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nischal-sadashivaiah.vercel.app/">
   <meta property="og:title" content="Nischal Sadashivaiah · AI Master's Student, Chang Gung University">
-  <meta property="og:description" content="M.S. Artificial Intelligence student (M1561031). Research in ML for network intrusion detection; projects in financial NLP and AIoT.">
+  <meta property="og:description" content="M.S. Artificial Intelligence student (M1561031). Research in ML for thermoelectric materials and network intrusion detection; projects in emergency support and financial NLP.">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Nischal Sadashivaiah · AI Master's Student">
-  <meta name="twitter:description" content="ML for network security, financial NLP and AIoT · Chang Gung University.">
+  <meta name="twitter:description" content="ML for materials, network security and financial NLP · Chang Gung University.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,7 +61,8 @@
             First-year Master's student in Artificial Intelligence with a background in Electronics
             and Communication Engineering. I build machine-learning systems that work close to
             real-world networks, sensors and data — from <strong>intrusion detection</strong> to
-            <strong>financial NLP</strong> — with a growing focus on <strong>AIoT</strong>.
+            <strong>financial NLP</strong> and <strong>emergency support</strong>. My thesis research uses
+            machine learning to find better <strong>thermoelectric materials</strong>.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary magnetic" href="#research" data-cursor="View"><span>View my work</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -88,8 +89,8 @@
 
     <div class="marquee glass" aria-label="Skills">
       <div class="track">
-        <span>Machine Learning</span><span>AIoT</span><span>Network Security</span><span>NLP</span><span>FinBERT</span><span>Generative AI</span><span>Python</span><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>Embedded Systems</span>
-        <span aria-hidden="true">Machine Learning</span><span aria-hidden="true">AIoT</span><span aria-hidden="true">Network Security</span><span aria-hidden="true">NLP</span><span aria-hidden="true">FinBERT</span><span aria-hidden="true">Generative AI</span><span aria-hidden="true">Python</span><span aria-hidden="true">FastAPI</span><span aria-hidden="true">React</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Docker</span><span aria-hidden="true">Embedded Systems</span>
+        <span>Machine Learning</span><span>AIoT</span><span>Network Security</span><span>NLP</span><span>FinBERT</span><span>Generative AI</span><span>Materials Informatics</span><span>Python</span><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>Embedded Systems</span>
+        <span aria-hidden="true">Machine Learning</span><span aria-hidden="true">AIoT</span><span aria-hidden="true">Network Security</span><span aria-hidden="true">NLP</span><span aria-hidden="true">FinBERT</span><span aria-hidden="true">Generative AI</span><span aria-hidden="true">Materials Informatics</span><span aria-hidden="true">Python</span><span aria-hidden="true">FastAPI</span><span aria-hidden="true">React</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">Docker</span><span aria-hidden="true">Embedded Systems</span>
       </div>
     </div>
 
@@ -105,7 +106,7 @@
           <div class="card glass tilt">
             <h3>Master's Program, Artificial Intelligence</h3>
             <p class="where">Chang Gung University · Taoyuan, Taiwan</p>
-            <p>First-year graduate student. Focus areas: machine learning, generative AI, and AIoT.</p>
+            <p>First-year graduate student. Focus areas: machine learning, generative AI, and AIoT. Thesis research: machine learning for thermoelectric materials.</p>
           </div>
         </li>
         <li class="reveal" style="--c: var(--pink)">
@@ -189,6 +190,119 @@
       <article class="paper glow reveal">
         <div class="paper-inner">
           <div class="paper-top">
+            <span class="badge b-violet">Thesis research</span><span class="meta">2026 – present · Master's thesis</span>
+          </div>
+          <h3>Thermoelectric Discovery Engine</h3>
+          <p class="venue">Machine learning to predict and screen tin-chalcogenide (SnS / SnSe) materials that turn heat into electricity</p>
+          <ul class="stack" aria-label="Tech stack">
+            <li>Python</li><li>XGBoost</li><li>CatBoost</li><li>PyTorch</li><li>Transfer learning</li><li>Materials informatics</li>
+          </ul>
+
+          <figure class="pipeline">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/thermo-pipeline-vertical.svg">
+              <img src="assets/thermo-pipeline.svg" alt="Pipeline of the thermoelectric engine: a formula and temperature are turned into physics features, a transfer-learning model corrects the prediction with measured data, and the output is conductivity, Seebeck coefficient, thermal conductivity and zT with ranked candidates and uncertainty flags." width="880" height="200" loading="lazy">
+            </picture>
+            <figcaption>From a chemical formula to predicted transport properties and a ranked list of candidates.</figcaption>
+          </figure>
+
+          <div class="metrics" aria-label="Key results">
+            <div class="metric m-violet"><b>−50%</b><span>zT error after calibration (MAE 0.232 → 0.117, cross-validated)</span></div>
+            <div class="metric m-pink"><b>55 papers</b><span>2,132 SnS / SnSe measurements in the co-doping engine</span></div>
+            <div class="metric m-amber"><b>0.251</b><span>zT MAE on 8 unseen papers (baseline 0.340)</span></div>
+          </div>
+
+          <div class="paper-grid">
+            <div class="mini m-violet">
+              <h4>Problem</h4>
+              <p>Testing a new thermoelectric material means making and measuring it. I want to know which doped SnS / SnSe compositions are worth making, especially for a zT of 1 or more between 300 and 600 K.</p>
+            </div>
+            <div class="mini m-pink">
+              <h4>Approach</h4>
+              <p>A calibration layer corrects published KRICT models, which are based on DFT, with measured data. A second engine then predicts co-doped compositions, screens candidates and works back to precursor masses.</p>
+            </div>
+            <div class="mini m-amber">
+              <h4>What I learned</h4>
+              <p>Splitting data by formula or by paper gives a much more honest score than a random split. The models can still miss unusually good materials, so top candidates are ideas to test in the lab, not results.</p>
+            </div>
+          </div>
+
+          <div class="role">
+            <h4>My role</h4>
+            <ul>
+              <li>Set the research question and specified the physics, units and composition rules the engine follows.</li>
+              <li>Extended the open KRICT-DATA pipeline with a multi-dopant formula parser, crystal-direction inputs, four correction models and checks that flag extrapolation.</li>
+              <li>Brought together published datasets (sysTEm, ESTM, Starrydata2) and evaluated models with leakage-controlled splits and one-time test sets.</li>
+              <li>Rechecked the published zT data for Sn<sub>0.96</sub>Na<sub>0.01</sub>Ag<sub>0.03</sub>S as a separate, reproducible validation project.</li>
+            </ul>
+          </div>
+          <p class="project-links">
+            <a class="btn btn-primary btn-sm magnetic" href="https://github.com/NischalRaj16/thermoelectric-discovery-engine" target="_blank" rel="noopener" data-cursor="Code"><span>Discovery engine</span></a>
+            <a class="btn btn-glass btn-sm magnetic" href="https://github.com/NischalRaj16/sns-snse-codoping-engine" target="_blank" rel="noopener" data-cursor="Code"><span>Co-doping engine</span></a>
+            <a class="btn btn-glass btn-sm magnetic" href="https://github.com/NischalRaj16/sn-na-ag-thermoelectric-validation" target="_blank" rel="noopener" data-cursor="Code"><span>Validation study</span></a>
+          </p>
+        </div>
+      </article>
+
+      <article class="paper glow reveal">
+        <div class="paper-inner">
+          <div class="paper-top">
+            <span class="badge b-cyan">Team project</span><span class="meta">2026 · Team 10 · Generative AI course</span>
+          </div>
+          <h3>SafeReady Taiwan</h3>
+          <p class="venue">Offline-first emergency and emotional-support companion for students, visitors and residents in Taiwan</p>
+          <ul class="stack" aria-label="Tech stack">
+            <li>Node.js</li><li>JavaScript</li><li>Service worker</li><li>Groq</li><li>Gemini</li><li>Whisper</li><li>Supabase</li>
+          </ul>
+
+          <figure class="pipeline">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/safeready-flow-vertical.svg">
+              <img src="assets/safeready-flow.svg" alt="How SafeReady works: a typed or spoken message goes through rule-based triage on the device, which shows sourced safety steps that work offline, and then an AI assistant explains them and helps with shelters and a family message." width="880" height="200" loading="lazy">
+            </picture>
+            <figcaption>Rules decide what is urgent; AI only explains and supports.</figcaption>
+          </figure>
+
+          <div class="metrics" aria-label="Key results">
+            <div class="metric m-violet"><b>4,339</b><span>earthquake shelters searchable offline</span></div>
+            <div class="metric m-pink"><b>3 languages</b><span>English · 繁體中文 · Tiếng Việt</span></div>
+            <div class="metric m-amber"><b>208</b><span>automated checks passing</span></div>
+          </div>
+
+          <div class="paper-grid">
+            <div class="mini m-cyan">
+              <h4>Problem</h4>
+              <p>Taiwan has excellent emergency guidance, but it is spread across agencies, often Chinese-first, and hard to reach when the network is down.</p>
+            </div>
+            <div class="mini m-green">
+              <h4>What it does</h4>
+              <p>Captain Cat, the in-app guide, gives sourced safety steps, finds nearby shelters, drafts a message to family for you to review, and offers calm support.</p>
+            </div>
+            <div class="mini m-violet">
+              <h4>Key decision</h4>
+              <p>A language model never decides whether something is an emergency. Crisis messages get reviewed text and 119 / 110 / 1925, and are not sent to an AI provider.</p>
+            </div>
+          </div>
+
+          <div class="role">
+            <h4>My role</h4>
+            <ul>
+              <li>Responsible for the system architecture: one server that holds every API key, and an app that keeps working offline.</li>
+              <li>Responsible for the triage engine that recognises hazards and needs and shows the right safety steps first.</li>
+              <li>Integrated the AI providers (Groq and Gemini), with fallbacks that are always labelled.</li>
+              <li>Responsible for the automated test suite and for deploying the live app.</li>
+            </ul>
+          </div>
+          <p class="project-links">
+            <a class="btn btn-primary btn-sm magnetic" href="https://safeready-taiwan.onrender.com/" target="_blank" rel="noopener" data-cursor="Open"><span>Open the live app</span></a>
+            <a class="btn btn-glass btn-sm magnetic" href="https://github.com/NischalRaj16/SafeReady" target="_blank" rel="noopener" data-cursor="Code"><span>View code on GitHub</span></a>
+          </p>
+        </div>
+      </article>
+
+      <article class="paper glow reveal">
+        <div class="paper-inner">
+          <div class="paper-top">
             <span class="badge b-cyan">Open-source project</span><span class="meta">2026 · GitHub</span>
           </div>
           <h3>FinSentiment Portal</h3>
@@ -218,6 +332,16 @@
               <h4>Engineering</h4>
               <p>Full-stack app with private per-user watchlists, secure sessions, PostgreSQL storage, Docker setup, and 194 backend tests plus an end-to-end smoke test.</p>
             </div>
+          </div>
+
+          <div class="role">
+            <h4>My role</h4>
+            <ul>
+              <li>Designed and built the full-stack application: FastAPI backend, PostgreSQL database and React frontend.</li>
+              <li>Built the two-tier analysis, from the FinBERT / VADER / lexicon ensemble to the LLM prompts and 1–5 risk scale.</li>
+              <li>Added user accounts, private watchlists, news feeds and real-time alerts.</li>
+              <li>Wrote the tests, Docker setup, documentation and demo.</li>
+            </ul>
           </div>
           <p class="project-links">
             <a class="btn btn-primary btn-sm magnetic" href="https://github.com/NischalRaj16/finsentiment-portal" target="_blank" rel="noopener" data-cursor="Code"><span>View code on GitHub</span></a>
@@ -280,7 +404,7 @@
         <a href="https://github.com/NischalRaj16" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.8 2.8 5.8 3.1 5.8 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </div>
-    <p class="foot-note">© <span id="year">2026</span> Nischal Sadashivaiah · Hosted on Vercel · Last updated <time datetime="2026-10-02">Oct 2, 2026</time></p>
+    <p class="foot-note">© <span id="year">2026</span> Nischal Sadashivaiah · Hosted on Vercel · Last updated <time datetime="2026-12-26">Dec 26, 2026</time></p>
   </footer>
 
   <script src="script.js"></script>

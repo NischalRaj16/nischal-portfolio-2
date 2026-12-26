@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" font-family="Inter, system-ui, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#8a8f96"/></marker></defs>
+  <g stroke="#8a8f96" stroke-width="2" marker-end="url(#a)">
+    <line x1="195" y1="100" x2="231" y2="100"/>
+    <line x1="420" y1="100" x2="456" y2="100"/>
+    <line x1="645" y1="100" x2="681" y2="100"/>
+  </g>
+  <rect x="12" y="40" width="180" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="102" y="78" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Your message</text>
+  <text x="102" y="102" text-anchor="middle" font-size="12" fill="#5b6168">typed or spoken</text>
+  <text x="102" y="120" text-anchor="middle" font-size="12" fill="#5b6168">EN · 繁中 · Tiếng Việt</text>
+  <rect x="237" y="40" width="180" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="327" y="78" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">On-device triage</text>
+  <text x="327" y="102" text-anchor="middle" font-size="12" fill="#5b6168">rules, not a model</text>
+  <text x="327" y="120" text-anchor="middle" font-size="12" fill="#5b6168">decide urgency</text>
+  <rect x="462" y="40" width="180" height="120" rx="10" fill="#f0fdfa" stroke="#0d9488"/>
+  <text x="552" y="78" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2328">Sourced safety steps</text>
+  <text x="552" y="102" text-anchor="middle" font-size="12" fill="#5b6168">work offline</text>
+  <text x="552" y="120" text-anchor="middle" font-size="12" fill="#5b6168">119 / 110 / 1925</text>
+  <rect x="687" y="40" width="180" height="120" rx="10" fill="#e8f3ec" stroke="#4f8a64"/>
+  <text x="777" y="78" text-anchor="middle" font-size="15" font-weight="600" fill="#2f6b45">AI support</text>
+  <text x="777" y="102" text-anchor="middle" font-size="12" fill="#5b6168">Groq or Gemini explains</text>
+  <text x="777" y="120" text-anchor="middle" font-size="12" fill="#5b6168">shelter · family message</text>
+</svg>
